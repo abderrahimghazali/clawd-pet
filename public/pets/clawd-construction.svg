@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .cons-body { transform-origin: 7.5px 15px; animation: cons-bob 3s infinite ease-in-out; }
+      @keyframes cons-bob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.97); } }
+      .cons-a { animation: cons-sa 1s infinite; }
+      .cons-b { animation: cons-sb 1s infinite; }
+      .cons-light { animation: cons-sb 0.5s infinite; }
+      .cons-blink { transform-origin: 7.5px 9px; animation: cons-bl 4s infinite; }
+      @keyframes cons-bl { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+      @keyframes cons-sa { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes cons-sb { 0%, 49% { opacity: 0.2; } 50%, 100% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g class="cons-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="cons-blink" fill="#000">
+      <rect x="4" y="8" width="1" height="2"/>
+      <rect x="10" y="8" width="1" height="2"/>
+    </g>
+    <g fill="#FFC107">
+      <rect x="5" y="3" width="5" height="1"/>
+      <rect x="4" y="4" width="7" height="1"/>
+      <rect x="2" y="5" width="11" height="1"/>
+    </g>
+    <rect x="7" y="3" width="1" height="2" fill="#FFA000"/>
+  </g>
+  <g fill="#78909C">
+    <rect x="-4" y="12" width="1" height="3"/>
+    <rect x="17" y="12" width="1" height="3"/>
+  </g>
+  <rect x="-5" y="10" width="24" height="2" fill="#FFC107"/>
+  <g class="cons-a" fill="#37474F">
+    <rect x="-5" y="10" width="3" height="2"/>
+    <rect x="1" y="10" width="3" height="2"/>
+    <rect x="7" y="10" width="3" height="2"/>
+    <rect x="13" y="10" width="3" height="2"/>
+  </g>
+  <g class="cons-b" fill="#37474F">
+    <rect x="-2" y="10" width="3" height="2"/>
+    <rect x="4" y="10" width="3" height="2"/>
+    <rect x="10" y="10" width="3" height="2"/>
+    <rect x="16" y="10" width="3" height="2"/>
+  </g>
+  <rect class="cons-light" x="-5" y="8" width="2" height="2" fill="#FF9800"/>
+</svg>

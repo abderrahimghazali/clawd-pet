@@ -13,14 +13,18 @@ const categoryMap: Record<string, Category> = {
   '201': 'http-status',
   '204': 'http-status',
   '301': 'http-status',
+  '302': 'http-status',
+  '304': 'http-status',
   '400': 'http-status',
   '401': 'http-status',
   '402': 'http-status',
   '403': 'http-status',
   '404': 'http-status',
   '408': 'http-status',
+  '409': 'http-status',
   '410': 'http-status',
   '418': 'http-status',
+  '422': 'http-status',
   '429': 'http-status',
   '451': 'http-status',
   '500': 'http-status',
@@ -91,6 +95,10 @@ const categoryMap: Record<string, Category> = {
   'working-rubber-duck': 'working',
   'working-firefighting': 'working',
   'working-rollback': 'working',
+  'working-planning': 'working',
+  'working-streaming': 'working',
+  'working-awaiting-approval': 'working',
+  'working-subagents': 'working',
 };
 
 function formatName(slug: string): string {
@@ -135,6 +143,8 @@ const petSlugs = [
   'clawd-star', 'clawd-static-base', 'clawd-studying', 'clawd-superhero',
   'clawd-surfing', 'clawd-swimming', 'clawd-telescope', 'clawd-time-travel',
   'clawd-trophy', 'clawd-umbrella', 'clawd-waving', 'clawd-yoga',
+  'clawd-success', 'clawd-warning', 'clawd-searching', 'clawd-empty',
+  'clawd-downloading', 'clawd-uploading', 'clawd-locked', 'clawd-construction',
   // Working
   'clawd-working-beacon', 'clawd-working-building', 'clawd-working-carrying',
   'clawd-working-conducting', 'clawd-working-confused', 'clawd-working-debugger',
@@ -145,13 +155,15 @@ const petSlugs = [
   'clawd-working-typing', 'clawd-working-wizard',
   'clawd-working-context-full', 'clawd-working-tool-calling', 'clawd-working-rubber-duck',
   'clawd-working-firefighting', 'clawd-working-rollback',
+  'clawd-working-planning', 'clawd-working-streaming',
+  'clawd-working-awaiting-approval', 'clawd-working-subagents',
   // Seasonal
   'clawd-valentine', 'clawd-halloween', 'clawd-christmas', 'clawd-new-year',
   'clawd-spring', 'clawd-summer', 'clawd-autumn', 'clawd-winter', 'clawd-thanksgiving',
   // HTTP Status
-  'clawd-200', 'clawd-201', 'clawd-204', 'clawd-301',
-  'clawd-400', 'clawd-401', 'clawd-402', 'clawd-403', 'clawd-404', 'clawd-408', 'clawd-410',
-  'clawd-418', 'clawd-429', 'clawd-451',
+  'clawd-200', 'clawd-201', 'clawd-204', 'clawd-301', 'clawd-302', 'clawd-304',
+  'clawd-400', 'clawd-401', 'clawd-402', 'clawd-403', 'clawd-404', 'clawd-408', 'clawd-409', 'clawd-410',
+  'clawd-418', 'clawd-422', 'clawd-429', 'clawd-451',
   'clawd-500', 'clawd-502', 'clawd-503', 'clawd-504',
 ];
 

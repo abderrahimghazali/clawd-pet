@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .e302-body { transform-origin: 7.5px 15px; animation: e302-lean 1.5s infinite alternate ease-in-out; }
+      .e302-eyes { animation: e302-look 1.5s infinite alternate ease-in-out; }
+      .e302-text { animation: e302-flash 2s infinite; }
+      @keyframes e302-flash { 0%, 70%, 100% { opacity: 1; } 35% { opacity: 0.4; } }
+      @keyframes e302-lean { from { transform: rotate(0deg); } to { transform: rotate(4deg); } }
+      @keyframes e302-look { from { transform: translateX(0); } to { transform: translateX(1px); } }
+      .e302-a1 { animation: e302-a1k 1.5s infinite; }
+      @keyframes e302-a1k { 0%, 9%, 100% { opacity: 0; } 10%, 95% { opacity: 1; } }
+      .e302-a2 { animation: e302-a2k 1.5s infinite; }
+      @keyframes e302-a2k { 0%, 34%, 100% { opacity: 0; } 35%, 95% { opacity: 1; } }
+      .e302-a3 { animation: e302-a3k 1.5s infinite; }
+      @keyframes e302-a3k { 0%, 59%, 100% { opacity: 0; } 60%, 95% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g class="e302-text" fill="#FF9800">
+    <rect x="2" y="-3" width="3" height="1"/>
+    <rect x="4" y="-2" width="1" height="1"/>
+    <rect x="2" y="-1" width="3" height="1"/>
+    <rect x="4" y="0" width="1" height="1"/>
+    <rect x="2" y="1" width="3" height="1"/>
+    <rect x="6" y="-3" width="3" height="1"/>
+    <rect x="6" y="-2" width="1" height="1"/>
+    <rect x="8" y="-2" width="1" height="1"/>
+    <rect x="6" y="-1" width="1" height="1"/>
+    <rect x="8" y="-1" width="1" height="1"/>
+    <rect x="6" y="0" width="1" height="1"/>
+    <rect x="8" y="0" width="1" height="1"/>
+    <rect x="6" y="1" width="3" height="1"/>
+    <rect x="10" y="-3" width="3" height="1"/>
+    <rect x="12" y="-2" width="1" height="1"/>
+    <rect x="10" y="-1" width="3" height="1"/>
+    <rect x="10" y="0" width="1" height="1"/>
+    <rect x="10" y="1" width="3" height="1"/>
+  </g>
+  <g fill="#FF9800">
+    <rect class="e302-a1" x="18" y="9" width="2" height="1"/>
+    <rect class="e302-a2" x="21" y="9" width="2" height="1"/>
+    <g class="e302-a3">
+      <rect x="24" y="8" width="1" height="1"/>
+      <rect x="25" y="9" width="1" height="1"/>
+      <rect x="24" y="10" width="1" height="1"/>
+    </g>
+  </g>
+  <g class="e302-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="e302-eyes">
+      <g fill="#000">
+        <rect x="4" y="8" width="1" height="2"/>
+        <rect x="10" y="8" width="1" height="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

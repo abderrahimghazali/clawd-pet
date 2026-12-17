@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .dl-body { transform-origin: 7.5px 15px; animation: dl-bob 3s infinite ease-in-out; }
+      @keyframes dl-bob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.97); } }
+      .dl-eyes { animation: dl-look 1.2s infinite; }
+      .dl-arrow { animation: dl-fall 1.2s infinite ease-in; }
+      .dl-fill { transform-origin: 16px 13px; animation: dl-load 3.6s infinite steps(9); }
+      @keyframes dl-look { 0% { transform: translate(1px, -1px); } 50%, 100% { transform: translate(1px, 0); } }
+      @keyframes dl-fall { 0% { opacity: 0; transform: translateY(-3px); } 20%, 80% { opacity: 1; } 100% { opacity: 0; transform: translateY(4px); } }
+      @keyframes dl-load { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g class="dl-arrow" fill="#42A5F5">
+    <rect x="20" y="2" width="1" height="1"/>
+    <rect x="20" y="3" width="1" height="1"/>
+    <rect x="18" y="4" width="1" height="1"/>
+    <rect x="20" y="4" width="1" height="1"/>
+    <rect x="22" y="4" width="1" height="1"/>
+    <rect x="19" y="5" width="3" height="1"/>
+    <rect x="20" y="6" width="1" height="1"/>
+  </g>
+  <rect x="15" y="12" width="11" height="3" fill="#90A4AE"/>
+  <rect x="16" y="13" width="9" height="1" fill="#ECEFF1"/>
+  <rect class="dl-fill" x="16" y="13" width="9" height="1" fill="#4CAF50"/>
+  <g class="dl-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="dl-eyes">
+      <g fill="#000">
+        <rect x="4" y="8" width="1" height="2"/>
+        <rect x="10" y="8" width="1" height="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

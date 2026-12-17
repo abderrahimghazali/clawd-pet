@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .e409-body { transform-origin: 7.5px 15px; animation: e409-squash 1s infinite alternate ease-in; }
+      .e409-l { animation: e409-hl 1s infinite alternate ease-in; }
+      .e409-r { animation: e409-hr 1s infinite alternate ease-in; }
+      .e409-spark { animation: e409-bang 1s infinite alternate ease-in; }
+      .e409-eyes { animation: e409-look 0.5s infinite alternate steps(2); }
+      .e409-text { animation: e409-flash 2s infinite; }
+      @keyframes e409-flash { 0%, 70%, 100% { opacity: 1; } 35% { opacity: 0.4; } }
+      @keyframes e409-squash { 0%, 70% { transform: scaleX(1); } 100% { transform: scaleX(0.9); } }
+      @keyframes e409-hl { from { transform: translateX(0); } to { transform: translateX(3px); } }
+      @keyframes e409-hr { from { transform: translateX(0); } to { transform: translateX(-3px); } }
+      @keyframes e409-bang { 0%, 75% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes e409-look { from { transform: translateX(-1px); } to { transform: translateX(1px); } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g class="e409-text" fill="#FF7043">
+    <rect x="2" y="-3" width="1" height="1"/>
+    <rect x="4" y="-3" width="1" height="1"/>
+    <rect x="2" y="-2" width="1" height="1"/>
+    <rect x="4" y="-2" width="1" height="1"/>
+    <rect x="2" y="-1" width="3" height="1"/>
+    <rect x="4" y="0" width="1" height="1"/>
+    <rect x="4" y="1" width="1" height="1"/>
+    <rect x="6" y="-3" width="3" height="1"/>
+    <rect x="6" y="-2" width="1" height="1"/>
+    <rect x="8" y="-2" width="1" height="1"/>
+    <rect x="6" y="-1" width="1" height="1"/>
+    <rect x="8" y="-1" width="1" height="1"/>
+    <rect x="6" y="0" width="1" height="1"/>
+    <rect x="8" y="0" width="1" height="1"/>
+    <rect x="6" y="1" width="3" height="1"/>
+    <rect x="10" y="-3" width="3" height="1"/>
+    <rect x="10" y="-2" width="1" height="1"/>
+    <rect x="12" y="-2" width="1" height="1"/>
+    <rect x="10" y="-1" width="3" height="1"/>
+    <rect x="12" y="0" width="1" height="1"/>
+    <rect x="10" y="1" width="3" height="1"/>
+  </g>
+  <g class="e409-l" fill="#EF5350">
+    <rect x="-9" y="9" width="4" height="1"/>
+    <rect x="-5" y="8" width="1" height="1"/>
+    <rect x="-4" y="9" width="1" height="1"/>
+    <rect x="-5" y="10" width="1" height="1"/>
+  </g>
+  <g class="e409-r" fill="#42A5F5">
+    <rect x="20" y="9" width="4" height="1"/>
+    <rect x="19" y="8" width="1" height="1"/>
+    <rect x="18" y="9" width="1" height="1"/>
+    <rect x="19" y="10" width="1" height="1"/>
+  </g>
+  <g class="e409-spark" fill="#FFD54F">
+    <rect x="-2" y="4" width="1" height="1"/>
+    <rect x="-3" y="5" width="3" height="1"/>
+    <rect x="-2" y="6" width="1" height="1"/>
+    <rect x="16" y="4" width="1" height="1"/>
+    <rect x="15" y="5" width="3" height="1"/>
+    <rect x="16" y="6" width="1" height="1"/>
+  </g>
+  <g class="e409-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="e409-eyes">
+      <g fill="#000">
+        <rect x="4" y="8" width="1" height="2"/>
+        <rect x="10" y="8" width="1" height="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

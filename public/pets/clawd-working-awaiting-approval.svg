@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .wap-al { transform-origin: 2px 10px; animation: wap-raise 0.5s infinite alternate ease-in-out; }
+      .wap-eyes { animation: wap-look 4s infinite; }
+      .wap-lb { animation: wap-tap 1.2s infinite; }
+      .wap-y { animation: wap-opt 1s infinite alternate; }
+      .wap-n { animation: wap-opt 1s infinite alternate-reverse; }
+      .wap-box { animation: wap-float 3s infinite ease-in-out; }
+      .wap-blink { transform-origin: 7.5px 9px; animation: wap-bl 4s infinite; }
+      @keyframes wap-bl { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+      @keyframes wap-raise { from { transform: rotate(60deg); } to { transform: rotate(80deg); } }
+      @keyframes wap-look { 0%, 70% { transform: translate(1px, -1px); } 80%, 100% { transform: translate(0, 0); } }
+      @keyframes wap-tap { 0%, 50%, 100% { transform: translateY(0); } 25% { transform: translateY(-1px); } }
+      @keyframes wap-opt { from { opacity: 1; } to { opacity: 0.3; } }
+      @keyframes wap-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1px); } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g class="wap-box">
+    <rect x="14" y="-8" width="14" height="11" fill="#90A4AE"/>
+    <rect x="15" y="-7" width="12" height="9" fill="#ECEFF1"/>
+    <g fill="#455A64">
+      <rect x="20" y="-6" width="3" height="1"/>
+      <rect x="22" y="-5" width="1" height="1"/>
+      <rect x="21" y="-4" width="1" height="1"/>
+      <rect x="21" y="-2" width="1" height="1"/>
+    </g>
+    <rect class="wap-y" x="16" y="0" width="4" height="1" fill="#4CAF50"/>
+    <rect class="wap-n" x="22" y="0" width="4" height="1" fill="#EF5350"/>
+    <rect x="17" y="3" width="2" height="1" fill="#90A4AE"/>
+    <rect x="16" y="4" width="1" height="1" fill="#90A4AE"/>
+  </g>
+  <g fill="#DE886D">
+    <rect x="3" y="13" width="1" height="2"/>
+    <rect x="9" y="13" width="1" height="2"/>
+    <g class="wap-lb">
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+    </g>
+    <rect x="2" y="6" width="11" height="7"/>
+    <g class="wap-al">
+      <rect x="0" y="9" width="2" height="2"/>
+    </g>
+    <rect x="13" y="9" width="2" height="2"/>
+  </g>
+  <g class="wap-eyes">
+    <g class="wap-blink" fill="#000">
+      <rect x="4" y="8" width="1" height="2"/>
+      <rect x="10" y="8" width="1" height="2"/>
+    </g>
+  </g>
+</svg>

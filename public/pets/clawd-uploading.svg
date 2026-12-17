@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .ul-body { transform-origin: 7.5px 15px; animation: ul-bob 3s infinite ease-in-out; }
+      @keyframes ul-bob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.97); } }
+      .ul-eyes { animation: ul-look 1.2s infinite; }
+      .ul-arrow { animation: ul-rise 1.2s infinite ease-out; }
+      .ul-fill { transform-origin: 16px 13px; animation: ul-load 3.6s infinite steps(9); }
+      .ul-cloud { animation: ul-drift 3s infinite ease-in-out; }
+      @keyframes ul-look { 0% { transform: translate(1px, 0); } 50%, 100% { transform: translate(1px, -1px); } }
+      @keyframes ul-rise { 0% { opacity: 0; transform: translateY(4px); } 20%, 70% { opacity: 1; } 100% { opacity: 0; transform: translateY(-4px); } }
+      @keyframes ul-load { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes ul-drift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(1px); } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g class="ul-cloud" fill="#B0BEC5">
+    <rect x="18" y="-7" width="3" height="1"/>
+    <rect x="17" y="-6" width="5" height="1"/>
+    <rect x="16" y="-5" width="8" height="1"/>
+    <rect x="16" y="-4" width="8" height="1"/>
+  </g>
+  <g class="ul-arrow" fill="#42A5F5">
+    <rect x="20" y="3" width="1" height="1"/>
+    <rect x="19" y="4" width="3" height="1"/>
+    <rect x="18" y="5" width="1" height="1"/>
+    <rect x="20" y="5" width="1" height="1"/>
+    <rect x="22" y="5" width="1" height="1"/>
+    <rect x="20" y="6" width="1" height="1"/>
+    <rect x="20" y="7" width="1" height="1"/>
+  </g>
+  <rect x="15" y="12" width="11" height="3" fill="#90A4AE"/>
+  <rect x="16" y="13" width="9" height="1" fill="#ECEFF1"/>
+  <rect class="ul-fill" x="16" y="13" width="9" height="1" fill="#42A5F5"/>
+  <g class="ul-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="ul-eyes">
+      <g fill="#000">
+        <rect x="4" y="8" width="1" height="2"/>
+        <rect x="10" y="8" width="1" height="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

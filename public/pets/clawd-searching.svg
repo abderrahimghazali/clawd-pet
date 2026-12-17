@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .srch-body { transform-origin: 7.5px 15px; animation: srch-bob 3s infinite ease-in-out; }
+      @keyframes srch-bob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.97); } }
+      .srch-eyes { animation: srch-look 4s infinite ease-in-out; }
+      .srch-lens { animation: srch-scan 4s infinite ease-in-out; }
+      .srch-blink { transform-origin: 7.5px 9px; animation: srch-bl 4s infinite; }
+      @keyframes srch-bl { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+      @keyframes srch-look { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(1px); } }
+      @keyframes srch-scan { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(3px, -3px); } 50% { transform: translate(6px, 0); } 75% { transform: translate(3px, 2px); } }
+      .srch-d1 { animation: srch-d1k 1.8s infinite; }
+      @keyframes srch-d1k { 0%, 14%, 100% { opacity: 0; } 15%, 90% { opacity: 1; } }
+      .srch-d2 { animation: srch-d2k 1.8s infinite; }
+      @keyframes srch-d2k { 0%, 39%, 100% { opacity: 0; } 40%, 90% { opacity: 1; } }
+      .srch-d3 { animation: srch-d3k 1.8s infinite; }
+      @keyframes srch-d3k { 0%, 64%, 100% { opacity: 0; } 65%, 90% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g fill="#90A4AE">
+    <rect class="srch-d1" x="17" y="13" width="1" height="1"/>
+    <rect class="srch-d2" x="20" y="13" width="1" height="1"/>
+    <rect class="srch-d3" x="23" y="13" width="1" height="1"/>
+  </g>
+  <g class="srch-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="srch-eyes">
+      <g class="srch-blink" fill="#000">
+        <rect x="4" y="8" width="1" height="2"/>
+        <rect x="10" y="8" width="1" height="2"/>
+      </g>
+    </g>
+  </g>
+  <g class="srch-lens">
+    <rect x="17" y="4" width="3" height="3" fill="#B3E5FC" opacity="0.5"/>
+    <g fill="#607D8B">
+      <rect x="16" y="3" width="5" height="1"/>
+      <rect x="16" y="7" width="5" height="1"/>
+      <rect x="16" y="4" width="1" height="3"/>
+      <rect x="20" y="4" width="1" height="3"/>
+    </g>
+    <g fill="#8D6E63">
+      <rect x="21" y="8" width="1" height="1"/>
+      <rect x="22" y="9" width="1" height="1"/>
+      <rect x="23" y="10" width="1" height="1"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .wpl-body { transform-origin: 7.5px 15px; animation: wpl-bob 3s infinite ease-in-out; }
+      @keyframes wpl-bob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.97); } }
+      .wpl-ar { transform-origin: 13px 10px; animation: wpl-point 0.8s infinite alternate ease-in-out; }
+      .wpl-eyes { animation: wpl-look 4s infinite; }
+      .wpl-blink { transform-origin: 7.5px 9px; animation: wpl-bl 4s infinite; }
+      @keyframes wpl-bl { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+      @keyframes wpl-point { from { transform: rotate(-20deg); } to { transform: rotate(-32deg); } }
+      @keyframes wpl-look { 0%, 30% { transform: translate(1px, -1px); } 40%, 60% { transform: translate(1px, 0); } 70%, 100% { transform: translate(1px, 1px); } }
+      .wpl-c1 { animation: wpl-c1k 4s infinite; }
+      @keyframes wpl-c1k { 0%, 14%, 100% { opacity: 0; } 15%, 95% { opacity: 1; } }
+      .wpl-c2 { animation: wpl-c2k 4s infinite; }
+      @keyframes wpl-c2k { 0%, 39%, 100% { opacity: 0; } 40%, 95% { opacity: 1; } }
+      .wpl-c3 { animation: wpl-c3k 4s infinite; }
+      @keyframes wpl-c3k { 0%, 64%, 100% { opacity: 0; } 65%, 95% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <rect x="16" y="0" width="11" height="14" fill="#B0BEC5"/>
+  <rect x="17" y="1" width="9" height="12" fill="#ECEFF1"/>
+  <rect x="20" y="-1" width="3" height="2" fill="#78909C"/>
+  <rect x="18" y="3" width="2" height="2" fill="#B0BEC5"/>
+  <rect x="21" y="3" width="4" height="1" fill="#90A4AE"/>
+  <rect x="18" y="6" width="2" height="2" fill="#B0BEC5"/>
+  <rect x="21" y="6" width="4" height="1" fill="#90A4AE"/>
+  <rect x="18" y="9" width="2" height="2" fill="#B0BEC5"/>
+  <rect x="21" y="9" width="4" height="1" fill="#90A4AE"/>
+  <g fill="#4CAF50">
+    <rect class="wpl-c1" x="18" y="3" width="2" height="2"/>
+    <rect class="wpl-c2" x="18" y="6" width="2" height="2"/>
+    <rect class="wpl-c3" x="18" y="9" width="2" height="2"/>
+  </g>
+  <g class="wpl-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <g class="wpl-ar">
+        <rect x="13" y="9" width="2" height="2"/>
+      </g>
+    </g>
+    <g class="wpl-eyes">
+      <g class="wpl-blink" fill="#000">
+        <rect x="4" y="8" width="1" height="2"/>
+        <rect x="10" y="8" width="1" height="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

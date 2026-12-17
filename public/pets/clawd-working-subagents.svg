@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .wsa-body { transform-origin: 7.5px 15px; animation: wsa-bob 3s infinite ease-in-out; }
+      @keyframes wsa-bob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.97); } }
+      .wsa-al { transform-origin: 2px 10px; animation: wsa-pl 0.6s infinite alternate ease-in-out; }
+      .wsa-ar { transform-origin: 13px 10px; animation: wsa-pr 0.6s infinite alternate-reverse ease-in-out; }
+      .wsa-m1 { animation: wsa-hop 0.6s infinite alternate ease-out; }
+      .wsa-m2 { animation: wsa-hop 0.6s infinite alternate-reverse ease-out; }
+      .wsa-blink { transform-origin: 7.5px 9px; animation: wsa-bl 4s infinite; }
+      @keyframes wsa-bl { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+      @keyframes wsa-pl { from { transform: rotate(0deg); } to { transform: rotate(30deg); } }
+      @keyframes wsa-pr { from { transform: rotate(0deg); } to { transform: rotate(-30deg); } }
+      @keyframes wsa-hop { from { transform: translateY(0); } to { transform: translateY(-2px); } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <rect x="-10" y="15" width="5" height="1" fill="#000" opacity="0.3"/>
+  <g class="wsa-m1">
+    <g fill="#DE886D">
+      <rect x="-10" y="11" width="5" height="3"/>
+      <rect x="-9" y="14" width="1" height="1"/>
+      <rect x="-7" y="14" width="1" height="1"/>
+      <rect x="-11" y="12" width="1" height="1"/>
+      <rect x="-5" y="12" width="1" height="1"/>
+    </g>
+    <g fill="#000">
+      <rect x="-9" y="12" width="1" height="1"/>
+      <rect x="-7" y="12" width="1" height="1"/>
+    </g>
+    <rect x="-9" y="9" width="3" height="2" fill="#42A5F5"/>
+  </g>
+  <rect x="20" y="15" width="5" height="1" fill="#000" opacity="0.3"/>
+  <g class="wsa-m2">
+    <g fill="#DE886D">
+      <rect x="20" y="11" width="5" height="3"/>
+      <rect x="21" y="14" width="1" height="1"/>
+      <rect x="23" y="14" width="1" height="1"/>
+      <rect x="19" y="12" width="1" height="1"/>
+      <rect x="25" y="12" width="1" height="1"/>
+    </g>
+    <g fill="#000">
+      <rect x="21" y="12" width="1" height="1"/>
+      <rect x="23" y="12" width="1" height="1"/>
+    </g>
+    <rect x="21" y="9" width="3" height="2" fill="#66BB6A"/>
+  </g>
+  <g class="wsa-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <g class="wsa-al">
+        <rect x="0" y="9" width="2" height="2"/>
+      </g>
+      <g class="wsa-ar">
+        <rect x="13" y="9" width="2" height="2"/>
+      </g>
+    </g>
+    <g class="wsa-blink" fill="#000">
+      <rect x="4" y="8" width="1" height="2"/>
+      <rect x="10" y="8" width="1" height="2"/>
+    </g>
+  </g>
+</svg>

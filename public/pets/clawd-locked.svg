@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .lck-body { animation: lck-no 2.5s infinite; }
+      .lck-lock { transform-origin: 20.5px 11px; animation: lck-deny 2.5s infinite; }
+      .lck-blink { transform-origin: 7.5px 9px; animation: lck-bl 4s infinite; }
+      @keyframes lck-bl { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+      @keyframes lck-no { 0%, 60%, 100% { transform: translateX(0); } 68%, 84% { transform: translateX(-1px); } 76%, 92% { transform: translateX(1px); } }
+      @keyframes lck-deny { 0%, 60%, 100% { transform: rotate(0deg); } 68% { transform: rotate(-10deg); } 76% { transform: rotate(10deg); } 84% { transform: rotate(-6deg); } 92% { transform: rotate(6deg); } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g class="lck-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="lck-blink" fill="#000">
+      <rect x="4" y="8" width="1" height="2"/>
+      <rect x="10" y="8" width="1" height="2"/>
+    </g>
+  </g>
+  <g class="lck-lock">
+    <g fill="#90A4AE">
+      <rect x="19" y="5" width="3" height="1"/>
+      <rect x="18" y="6" width="1" height="2"/>
+      <rect x="22" y="6" width="1" height="2"/>
+    </g>
+    <rect x="17" y="8" width="7" height="6" fill="#FFC107"/>
+    <rect x="17" y="13" width="7" height="1" fill="#FFA000"/>
+    <rect x="20" y="10" width="1" height="2" fill="#37474F"/>
+  </g>
+</svg>

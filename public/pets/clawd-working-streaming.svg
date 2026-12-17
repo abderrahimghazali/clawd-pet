@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -25 45 45" width="500" height="500">
+  <defs>
+    <style>
+      .wst-body { transform-origin: 7.5px 15px; animation: wst-bob 3s infinite ease-in-out; }
+      @keyframes wst-bob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.97); } }
+      .wst-mouth { animation: wst-talk 0.3s infinite alternate; }
+      .wst-cursor { animation: wst-cur 0.5s infinite steps(2); }
+      .wst-blink { transform-origin: 7.5px 9px; animation: wst-bl 4s infinite; }
+      @keyframes wst-bl { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+      @keyframes wst-talk { from { opacity: 1; } to { opacity: 0.2; } }
+      @keyframes wst-cur { from { opacity: 1; } to { opacity: 0; } }
+      .wst-t1 { animation: wst-t1k 3s infinite; }
+      @keyframes wst-t1k { 0%, 9%, 100% { opacity: 0; } 10%, 95% { opacity: 1; } }
+      .wst-t2 { animation: wst-t2k 3s infinite; }
+      @keyframes wst-t2k { 0%, 21%, 100% { opacity: 0; } 22%, 95% { opacity: 1; } }
+      .wst-t3 { animation: wst-t3k 3s infinite; }
+      @keyframes wst-t3k { 0%, 33%, 100% { opacity: 0; } 34%, 95% { opacity: 1; } }
+      .wst-t4 { animation: wst-t4k 3s infinite; }
+      @keyframes wst-t4k { 0%, 45%, 100% { opacity: 0; } 46%, 95% { opacity: 1; } }
+      .wst-t5 { animation: wst-t5k 3s infinite; }
+      @keyframes wst-t5k { 0%, 57%, 100% { opacity: 0; } 58%, 95% { opacity: 1; } }
+      .wst-t6 { animation: wst-t6k 3s infinite; }
+      @keyframes wst-t6k { 0%, 69%, 100% { opacity: 0; } 70%, 95% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="3" y="15" width="9" height="1" fill="#000" opacity="0.5"/>
+  <g fill="#78909C">
+    <rect class="wst-t1" x="17" y="3" width="3" height="1"/>
+    <rect class="wst-t2" x="21" y="3" width="2" height="1"/>
+    <rect class="wst-t3" x="24" y="3" width="4" height="1"/>
+    <rect class="wst-t4" x="17" y="5" width="2" height="1"/>
+    <rect class="wst-t5" x="20" y="5" width="4" height="1"/>
+    <rect class="wst-t6" x="17" y="7" width="3" height="1"/>
+  </g>
+  <rect class="wst-cursor" x="21" y="7" width="1" height="1" fill="#29B6F6"/>
+  <g class="wst-body">
+    <g fill="#DE886D">
+      <rect x="3" y="13" width="1" height="2"/>
+      <rect x="5" y="13" width="1" height="2"/>
+      <rect x="9" y="13" width="1" height="2"/>
+      <rect x="11" y="13" width="1" height="2"/>
+      <rect x="2" y="6" width="11" height="7"/>
+      <rect x="0" y="9" width="2" height="2"/>
+      <rect x="13" y="9" width="2" height="2"/>
+    </g>
+    <g class="wst-blink" fill="#000">
+      <rect x="4" y="8" width="1" height="2"/>
+      <rect x="10" y="8" width="1" height="2"/>
+    </g>
+    <rect class="wst-mouth" x="7" y="11" width="1" height="1" fill="#7B2D1E"/>
+  </g>
+</svg>
